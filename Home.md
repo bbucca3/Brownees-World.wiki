@@ -22,15 +22,12 @@ Welcome to the Browneesworld wiki!
 ### App Design
 
 #### Objective
-[explain the goal of the app]
 Educate potential rescue dog owners as to their responsibility/obligation in terms of dog rescue adoption
 
 #### Audience
-[who is this app targeting?]
 Pet owners new and old, also people who may not want to rescue a dog but still want to get involved somehow
 
 #### Experience
-[how will your users interact with this app?]
 Rescuing a dog involves a lot of new experiences. This app will help those experience(s) to be more positive overall by providing informative educational perspective. There's also a flash card based quiz.
 
 [Back to top ^](#)
@@ -40,7 +37,8 @@ Rescuing a dog involves a lot of new experiences. This app will help those exper
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
+* [Home screen]
+* [Donate screen]
 
 #### External services
 * [list which APIs or external services will your app use?]
