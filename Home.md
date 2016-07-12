@@ -37,11 +37,13 @@ Rescuing a dog involves a lot of new experiences. This app will help those exper
 ### Technical
 
 #### Screens
-* [Home screen]
-* [Donate screen]
+* Home screen
+* Donate screen
+* Quiz screen
 
 #### External services
-* [list which APIs or external services will your app use?]
+* paypal donate
+* json quiz questions
 
 #### Views, View Controllers, and other Classes
 * Views
@@ -63,24 +65,22 @@ Rescuing a dog involves a lot of new experiences. This app will help those exper
 
 #### Week 1
 _planing your app_
-* [goals for the week]
+* finish paper model
 
 #### Week 2
 _finishing a usable build_
-* [goals for the week, should be finishing a usable app]
+* working segues
 
 #### Week 3
-* [goals for the week]
+* finish UI and design app icon
 
 #### Week 4
-* [goals for the week, should be finishing all core features]
+* finishing all core features!
 
 #### Week 5
-_starting the polish_
-* [goals for the week]
+* make sure everything works
 
 #### Week 6
-_submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+* submitting to the App Store
 
 [Back to top ^](#)
