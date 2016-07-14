@@ -25,10 +25,10 @@ Welcome to the Browneesworld wiki!
 Educate potential rescue dog owners as to their responsibility/obligation in terms of dog rescue adoption
 
 #### Audience
-Pet owners new and old, also people who may not want to rescue a dog but still want to get involved somehow
+Pet owners new and old, also people who may not want to rescue/adopt a dog but still want to get involved somehow in the bettering of welfare for all dogs. 
 
 #### Experience
-Rescuing a dog involves a lot of new experiences. This app will help those experience(s) to be more positive overall by providing informative educational perspective. There's also a flash card based quiz.
+Rescuing a dog involves a lot of new experience. This app will help those experience(s) to be more positive overall by providing informative and educational perspective. There will also be a flash card game based quiz.
 
 [Back to top ^](#)
 
