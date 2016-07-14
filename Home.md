@@ -66,10 +66,11 @@ Rescuing a dog involves a lot of new experience. This app will help those experi
 #### Week 1
 _planing your app_
 * finish paper model
+* local json
 
 #### Week 2
 _finishing a usable build_
-* working segues
+* working on API and retrieving info
 
 #### Week 3
 * finish UI and design app icon
