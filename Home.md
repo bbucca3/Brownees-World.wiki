@@ -22,13 +22,13 @@ Welcome to the Browneesworld wiki!
 ### App Design
 
 #### Objective
-Educate potential rescue dog owners as to their responsibility/obligation in terms of dog rescue adoption
+To educate potential rescue dog owners as to their responsibility/obligation in terms of dog rescue. To inform the general population looking to get involved (without rescuing) some of the best ways to do so. To have donations sent back to Animal Assistance. 
 
 #### Audience
-Pet owners new and old, also people who may not want to rescue/adopt a dog but still want to get involved somehow in the bettering of welfare for all dogs. 
+Pet owners of all ages both new and old, also people who may not want to rescue/adopt a dog but still want to get involved somehow in the bettering of welfare (for all dogs). 
 
 #### Experience
-Rescuing a dog involves a lot of new experience. This app will help those experience(s) to be more positive overall by providing informative and educational perspective. There will also be a flash card game based quiz.
+Rescuing a dog involves many new experiences. This app will help those experiences to be more positive overall by providing an informative and educational perspective. There will also be a flash card game based quiz meant to test your knowledge of certain situations involving rescue/rescuing dogs.
 
 [Back to top ^](#)
 
@@ -40,10 +40,12 @@ Rescuing a dog involves a lot of new experience. This app will help those experi
 * Home screen
 * Donate screen
 * Quiz screen
+* Get Involved
 
 #### External services
-* paypal donate
-* json quiz questions
+* Paypal donate
+* json file for quiz questions
+* RescueGroups API
 
 #### Views, View Controllers, and other Classes
 * Views
@@ -54,7 +56,7 @@ Rescuing a dog involves a lot of new experience. This app will help those experi
   * [list any other classes you will need]
 
 #### Data models
-* [list all Parse data models your app will need]
+* json
 
 [Back to top ^](#)
 
@@ -66,11 +68,12 @@ Rescuing a dog involves a lot of new experience. This app will help those experi
 #### Week 1
 _planing your app_
 * finish paper model
-* local json
+* local json file with questions
 
 #### Week 2
 _finishing a usable build_
-* working on API and retrieving info
+* finish view layout
+* working API
 
 #### Week 3
 * finish UI and design app icon
