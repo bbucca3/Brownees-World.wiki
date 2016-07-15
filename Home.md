@@ -49,11 +49,21 @@ Rescuing a dog involves many new experiences. This app will help those experienc
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need]
+  * 4 Labels (Home)
+  * 4 Buttons (2 Transitions)
+  * 2 Textfields (2 Transitions)
+  * Independently Scrolling Rows (Involved)
+  * Grid Layout (Trivia)
+  * 4 Labels (Question)
 * View Controllers
-  * [list all view controllers you will need]
+  * Home View Controller
+  * Donate View Controller
+  * Trivia View Controller
+  * Question View Controller
+  * Involved View Controller
+  * 2 Transition View Controllers
 * Other Classes
-  * [list any other classes you will need]
+  * question struct
 
 #### Data models
 * json
