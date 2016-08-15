@@ -24,8 +24,9 @@ Welcome to the wiki for Brownee's World iOS app.
 ### Privacy Policy
 
 #### We do not store your data.
-We have no server database so we have nowhere to store any data. 
-[Privacy Policy](#https://www.rescuegroups.org/privacy-statement/)
+We have no server database so we have nowhere to store any data.
+ 
+[Privacy Policy](https://www.rescuegroups.org/privacy-statement/)
 
 [Back to top ^](#)
 
