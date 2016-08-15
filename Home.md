@@ -26,7 +26,7 @@ Welcome to the wiki for Brownee's World iOS app.
 #### We do not store your data.
 We have no server database so we have nowhere to store any data.
  
-[Privacy Policy](https://www.rescuegroups.org/privacy-statement/)
+[RescueGroups.org Privacy Policy](https://www.rescuegroups.org/privacy-statement/)
 
 [Back to top ^](#)
 
@@ -57,8 +57,9 @@ Rescuing a dog involves many new experiences. This app will help those experienc
 * Get Involved
 
 #### External services
-* json file for quiz questions
 * RescueGroups.org API
+* JSSAlertView
+* paper_onboarding
 
 #### Views, View Controllers, and other Classes
 * Views
@@ -70,13 +71,13 @@ Rescuing a dog involves many new experiences. This app will help those experienc
   * 4 Labels (Question)
 * View Controllers
   * Home View Controller
-  * Donate View Controller
   * Trivia View Controller
   * Question View Controller
   * Involved View Controller
-  * 2 Transition View Controllers
+  * Onboarding (About) View Controller
 * Other Classes
-  * question struct
+  * Question struct
+  * Organization struct
 
 #### Data models
 * local json
