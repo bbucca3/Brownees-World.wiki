@@ -64,11 +64,10 @@ Rescuing a dog involves many new experiences. This app will help those experienc
 #### Views, View Controllers, and other Classes
 * Views
   * 4 Labels (Home)
-  * 4 Buttons (2 Transitions)
-  * 2 Textfields (2 Transitions)
-  * Independently Scrolling Rows (Involved)
-  * Grid Layout (Trivia)
-  * 4 Labels (Question)
+  * 4 Buttons (4 Transitions)
+  * 2 Textfields (Credits)
+  * Collection View Grid Layout (Trivia)
+  * Map View
 * View Controllers
   * Home View Controller
   * Trivia View Controller
@@ -78,6 +77,8 @@ Rescuing a dog involves many new experiences. This app will help those experienc
 * Other Classes
   * Question struct
   * Organization struct
+  * Custom Label(s) 
+  * Collection View Cell
 
 #### Data models
 * local json
