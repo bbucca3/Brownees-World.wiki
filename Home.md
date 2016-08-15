@@ -1,7 +1,7 @@
-Welcome to the Browneesworld wiki!
+Welcome to the wiki for Brownee's World iOS app.
 
 ## Table of Contents
-  *[Privacy Policy](#privacy-policy)
+  * [Privacy Policy](#privacy-policy)
   * [App Design](#app-design)
     * [Objective](#objective)
     * [Audience](#audience)
@@ -23,7 +23,8 @@ Welcome to the Browneesworld wiki!
 
 ### Privacy Policy
 
-#### We don't store your data, period.
+#### We do not store your data.
+We have no server database so we have nowhere to store any data. 
 
 [Back to top ^](#)
 
@@ -54,9 +55,8 @@ Rescuing a dog involves many new experiences. This app will help those experienc
 * Get Involved
 
 #### External services
-* Paypal donate
 * json file for quiz questions
-* RescueGroups API
+* RescueGroups.org API
 
 #### Views, View Controllers, and other Classes
 * Views
@@ -77,7 +77,7 @@ Rescuing a dog involves many new experiences. This app will help those experienc
   * question struct
 
 #### Data models
-* json
+* local json
 
 [Back to top ^](#)
 
@@ -102,10 +102,5 @@ _finishing a usable build_
 #### Week 4
 * finishing all core features!
 
-#### Week 5
-* make sure everything works
-
-#### Week 6
-* submitting to the App Store
 
 [Back to top ^](#)
