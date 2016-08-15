@@ -1,6 +1,7 @@
 Welcome to the Browneesworld wiki!
 
 ## Table of Contents
+  *[Privacy Policy](#privacy-policy)
   * [App Design](#app-design)
     * [Objective](#objective)
     * [Audience](#audience)
@@ -18,6 +19,16 @@ Welcome to the Browneesworld wiki!
     * [Week 6](#week-6)
 
 ---
+
+
+### Privacy Policy
+
+#### We don't store your data, period.
+
+[Back to top ^](#)
+
+---
+
 
 ### App Design
 
