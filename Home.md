@@ -33,13 +33,13 @@ We have no server database so therefore we have nowhere to store any data.
 ### App Design
 
 #### Objective
-To educate potential rescue dog owners as to their responsibility/obligation in terms of dog rescue. To inform the general population looking to get involved (without rescuing) some of the best ways to do so. To have donations sent back to Animal Assistance. 
+To educate potential rescue dog owners as to their responsibility/obligation in terms of rescuing a dog with educational questions. Also to inform everyone and anyone looking to get involved (without rescuing) a local search feature to find some of the best ways to do so. 
 
 #### Audience
-Pet owners of all ages both new and old, also people who may not want to rescue/adopt a dog but still want to get involved somehow in the bettering of welfare (for all dogs). 
+Pet owners of all ages both new and old, also people who may not want to rescue or adopt a dog but still want to get involved somehow in improving welfare for all dogs (and other pets as well). 
 
 #### Experience
-Rescuing a dog involves many new experiences. This app will help those experiences to be more positive overall by providing an informative and educational perspective. There will also be a flash card game based quiz meant to test your knowledge of certain situations involving rescue/rescuing dogs.
+Rescuing a dog involves many new experiences. This app will help those experiences to be more positive overall by providing an informative and educational perspective. There are several quizzes meant to test your knowledge of certain situations involving rescue dogs, and interacting with dogs in general. Also there is a radius search function that displays local shelters and rescue organizations by (US 5 digit) zip code. 
 
 [Back to top ^](#)
 
@@ -49,9 +49,9 @@ Rescuing a dog involves many new experiences. This app will help those experienc
 
 #### Screens
 * Home screen
+* Quiz (questions) screen
+* Get Involved Search
 * Donate screen
-* Quiz screen
-* Get Involved
 
 #### External services
 * RescueGroups.org API
