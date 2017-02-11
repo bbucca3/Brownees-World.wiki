@@ -69,7 +69,7 @@ Rescuing a dog involves many new experiences. This app will help those experienc
   * Home View Controller
   * Trivia View Controller
   * Question View Controller
-  * Involved View Controller
+  * Get Involved View Controller
   * Onboarding (About) View Controller
 * Other Classes
   * Question struct
