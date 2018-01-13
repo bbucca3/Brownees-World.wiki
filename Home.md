@@ -22,7 +22,7 @@ Welcome to the wiki for Brownee's World iOS app.
 ### Privacy Policy
 
 #### Brownee's World does not store any of your data.
-We have no server database so therefore we have nowhere to store any data.
+We have no database therefore we have nowhere to store any data.
  
 [RescueGroups.org Privacy Statement](https://www.rescuegroups.org/privacy-statement/).
 
